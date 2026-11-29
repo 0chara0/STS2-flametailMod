@@ -81,5 +81,21 @@
   "FLAMETAIL_POWER_FLAMETAIL_INSIGHT_UPGRADED_POWER.title": "Insight",
   "FLAMETAIL_POWER_FLAMETAIL_INSIGHT_UPGRADED_POWER.description": "Whenever you generate a card, {Amount} random card(s) with an energy cost in your hand cost 0 for the rest of combat.",
   "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.title": "Night Must End",
-  "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.description": "At the start of your turn, add {Amount} [red]Poor Sleep[/red] to your hand, draw {Amount} card(s), [gold]Exhaust[/gold] {Amount} card(s), and gain {Amount} energy."
+  "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.description": "At the start of your turn, add {Amount} [red]Poor Sleep[/red] to your hand, draw {Amount} card(s), [gold]Exhaust[/gold] {Amount} card(s), and gain {Amount} energy.",
+  "FLAMETAIL_POWER_FLAMETAIL_ON_FIELD_ALLY_POWER.title": "On-Field Ally",
+  "FLAMETAIL_POWER_FLAMETAIL_ON_FIELD_ALLY_POWER.description": "Takes damage in your place until its HP runs out.",
+  "FLAMETAIL_POWER_FLAMETAIL_DRAIN_ECHO_POWER.title": "Drain Echo",
+  "FLAMETAIL_POWER_FLAMETAIL_DRAIN_ECHO_POWER.description": "The next card you play resolves {Amount} additional time(s).",
+  "FLAMETAIL_POWER_FLAMETAIL_ENERGY_NEXT_TURN_POWER.title": "Next-Turn Energy",
+  "FLAMETAIL_POWER_FLAMETAIL_ENERGY_NEXT_TURN_POWER.description": "Gain {Amount} energy at the start of your next turn.",
+  "FLAMETAIL_POWER_FLAMETAIL_FIRE_METEOR_EXTRA_TURN_POWER.title": "Fire Meteor - Extra Turn",
+  "FLAMETAIL_POWER_FLAMETAIL_FIRE_METEOR_EXTRA_TURN_POWER.description": "Take an extra turn after your next turn ends.",
+  "FLAMETAIL_POWER_FLAMETAIL_FLUID_MOTION_POWER.title": "Fluid Motion",
+  "FLAMETAIL_POWER_FLAMETAIL_FLUID_MOTION_POWER.description": "Whenever you gain [gold]Footwork[/gold], return Fluid Motion to your hand.",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_PENDING_POWER.title": "High-Velocity Impact - Pending",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_PENDING_POWER.description": "Gain {Amount} temporary [gold]Strength[/gold] at the start of your next turn.",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_TEMP_STRENGTH_POWER.title": "High-Velocity Impact - Temp Strength",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_TEMP_STRENGTH_POWER.description": "Gain {Amount} temporary [gold]Strength[/gold] this turn; removed at end of turn.",
+  "FLAMETAIL_POWER_FLAMETAIL_RETAIN_ALL_COUNTERS_POWER.title": "Retain All Counters",
+  "FLAMETAIL_POWER_FLAMETAIL_RETAIN_ALL_COUNTERS_POWER.description": "Skip the Counter retain choice this turn and retain all [gold]Counter[/gold] cards in your hand."
 }

@@ -7,11 +7,11 @@ namespace flametail.Helpers;
 /// <summary>
 /// 开发工具：把原版 UI 纹理（卡框/肖像边框/能量图标等）dump 成 PNG，
 /// 供设计稿对齐真实尺寸与布局。资源加载失败只记日志，绝不影响 mod 启动。
-/// 输出目录：E:/aitool/flametailMod/tools/pck_dump/
+/// 输出目录：E:/aitool/flametailMod/docs/参考原版UI/pck_dump/
 /// </summary>
 public static class DumpUiTextures
 {
-    private const string OutDir = "E:/aitool/flametailMod/tools/pck_dump";
+    private const string OutDir = "E:/aitool/flametailMod/docs/参考原版UI/pck_dump";
 
     private static readonly string[] Paths =
     [

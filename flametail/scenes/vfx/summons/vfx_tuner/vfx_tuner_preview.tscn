@@ -1,0 +1,56 @@
+[gd_scene load_steps=7 format=3 uid="uid://buy0m7n8p2207"]
+
+[ext_resource type="Script" path="res://flametail/scenes/vfx/summons/vfx_tuner/vfx_tuner_preview.gd" id="1_tuner"]
+[ext_resource type="SpineSkeletonDataResource" path="res://flametail/animations/vfx/summons/armor_upgrade/armor_upgrade_skel_data.tres" id="2_s2m83"]
+[ext_resource type="Material" path="res://flametail/scenes/vfx/hits/hit_vfx_premul.tres" id="3_clnk7"]
+[ext_resource type="SpriteFrames" path="res://flametail/images/vfx/hits/generated/blemsh_skill_02_range/blemsh_skill_02_range_frames.tres" id="4_t5gch"]
+[ext_resource type="SpriteFrames" path="res://flametail/images/vfx/hits/generated/blemsh_skill_02_start_back/blemsh_skill_02_start_back_frames.tres" id="5_m4700"]
+[ext_resource type="SpriteFrames" path="res://flametail/images/vfx/hits/generated/blemsh_skill_02_start_front/blemsh_skill_02_start_front_frames.tres" id="6_30n8l"]
+
+[node name="VfxTunerPreview" type="Node2D"]
+position = Vector2(500, 400)
+script = ExtResource("1_tuner")
+z_enter = 1
+
+[node name="SpineSprite" type="SpineSprite" parent="."]
+skeleton_data_res = ExtResource("2_s2m83")
+preview_skin = "Default"
+preview_animation = "Skill_2"
+preview_frame = true
+preview_time = 0.0
+scale = Vector2(0.35, 0.35)
+
+[node name="Effect_enter" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = 1
+material = ExtResource("3_clnk7")
+scale = Vector2(0.6131, 0.6131)
+sprite_frames = ExtResource("4_t5gch")
+frame = 26
+frame_progress = 0.25
+offset = Vector2(-25.5, -103)
+
+[node name="DragHandle_enter" type="Node2D" parent="Effect_enter"]
+
+[node name="Effect_back" type="AnimatedSprite2D" parent="."]
+visible = false
+z_index = -1
+material = ExtResource("3_clnk7")
+scale = Vector2(0.6131, 0.6131)
+sprite_frames = ExtResource("5_m4700")
+frame = 1
+frame_progress = 0.39999986
+offset = Vector2(-7.5, -347.5)
+
+[node name="DragHandle_back" type="Node2D" parent="Effect_back"]
+
+[node name="Effect_front" type="AnimatedSprite2D" parent="."]
+visible = false
+material = ExtResource("3_clnk7")
+scale = Vector2(0.6131, 0.6131)
+sprite_frames = ExtResource("6_30n8l")
+frame = 17
+frame_progress = 0.49999985
+offset = Vector2(45, -269)
+
+[node name="DragHandle_front" type="Node2D" parent="Effect_front"]

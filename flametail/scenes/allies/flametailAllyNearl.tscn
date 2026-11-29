@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="SpineSkeletonDataResource" path="res://flametail/animations/vfx/summons/nocturnal_bright/nocturnal_bright_skel_data.tres" id="1_skel"]
+
+[node name="flametailAllyNearl" type="Node2D"]
+
+[node name="Visuals" type="SpineSprite" parent="."]
+skeleton_data_res = ExtResource("1_skel")
+preview_skin = "Default"
+preview_animation = "Idle"
+self_modulate = Color(1, 0.95, 0.65, 1)
+unique_name_in_owner = true
+position = Vector2(0, -19)
+scale = Vector2(0.35, 0.35)
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -120.0
+offset_top = -330.0
+offset_right = 120.0
+offset_bottom = 10.0
+mouse_filter = 2
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -160)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -330)

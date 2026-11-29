@@ -11,7 +11,7 @@ namespace flametail.Nodes.Vfx;
 
 /// <summary>
 /// 脚底特效:在生物脚底(角色身后容器,spine 之下)播放 flipbook 动画。
-/// SpriteFrames 复用 tools/build_hit_vfx.py 生成的 generated/&lt;id&gt;/&lt;id&gt;_frames.tres,
+/// SpriteFrames 复用 flametail/images/vfx/hits/build_hit_vfx.py 生成的 generated/&lt;id&gt;/&lt;id&gt;_frames.tres,
 /// 加色材质与命中特效共用。不随机翻转(FOOT 类素材自带构图方向)。
 /// 单次模式(loop=false)播完自毁;循环模式(loop=true)由调用方管理生命周期。
 /// </summary>

@@ -71,8 +71,10 @@ public partial class SummonedAllyVfx : Node2D
     [Export] public string EnterEffectId { get; set; } = "";
 
     /// <summary>
-    /// 入场特效的精灵绘制偏移,屏幕像素(已含缩放),相对召唤物原点(骨架原点)。
-    /// 换算:offset = 脚底基线像素 − (素材锚点 − 图中心) × EnterEffectScale。
+    /// 入场特效的精灵绘制偏移，素材像素（= 图中心 − 素材锚点）。
+    /// 绘制时还会被 <see cref="EnterEffectScale"/> 再缩放一次，不要再预乘世界缩放。
+    /// 若场景的 SpineSprite 自身有 position 下沉（如 -19），这里要再减去
+    /// 「下沉量 ÷ EnterEffectScale」，让根节点下的特效与骨架同步抬升。
     /// </summary>
     [Export] public Vector2 EnterEffectOffset { get; set; } = Vector2.Zero;
 
@@ -103,8 +105,11 @@ public partial class SummonedAllyVfx : Node2D
     [Export] public string AttackEffectBone { get; set; } = "";
 
     /// <summary>
-    /// 攻击特效精灵绘制偏移,骨骼节点局部像素(会随 SpineSprite 缩放一起生效)。
-    /// 换算:offset = (图中心 − 素材锚点) × 目标世界缩放 ÷ SpineSprite scale。
+    /// 攻击特效精灵绘制偏移，素材像素（= 图中心 − 素材锚点）。
+    /// 骨骼跟随时 SpineBoneNode 继承 SpineSprite 缩放，Sprite 自身再乘
+    /// <see cref="AttackEffectScale"/>，总缩放 = 目标世界缩放；这里不要再预乘世界缩放，
+    /// 也不要再除以 SpineSprite scale。非骨骼层若遇到 SpineSprite 自身 position 下沉，
+    /// 再减去「下沉量 ÷ AttackEffectScale」。
     /// </summary>
     [Export] public Vector2 AttackEffectOffset { get; set; } = Vector2.Zero;
 
@@ -249,7 +254,7 @@ public partial class SummonedAllyVfx : Node2D
     /// <summary>射弹整体缩放(1.0 = 素材原始像素尺寸)。</summary>
     [Export] public float ProjectileScale { get; set; } = 1f;
 
-    // 与 tools/build_hit_vfx.py 的 PREMULTIPLIED_EFFECTS 保持一致:含 AlphaBlend 成分的
+    // 与 flametail/images/vfx/hits/build_hit_vfx.py 的 PREMULTIPLIED_EFFECTS 保持一致:含 AlphaBlend 成分的
     // 预乘烘焙素材必须用预乘混合,加色会丢暗色半透明内容;纯亮辉光素材用加色。
     private static readonly System.Collections.Generic.HashSet<string> PremultipliedEffects = new()
     {
@@ -734,7 +739,7 @@ public partial class SummonedAllyVfx : Node2D
         {
             if (!sprite.HasAnimation(animationName))
             {
-                GD.PushWarning($"[SummonedAllyVfx] Animation '{animationName}' not found on '{Name}'.");
+                Entry.Logger.Warn($"[SummonedAllyVfx] Animation '{animationName}' not found on '{Name}'.");
                 tcs.TrySetResult(0f);
                 return;
             }

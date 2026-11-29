@@ -12,7 +12,7 @@ namespace flametail.Nodes.Vfx;
 
 /// <summary>
 /// 命中特效:在目标身上播放一次 flipbook 动画(带 additive 发光材质)后自动销毁。
-/// 场景与 SpriteFrames 由 <c>tools/build_hit_vfx.py</c> 生成,位于
+/// 场景与 SpriteFrames 由 <c>flametail/images/vfx/hits/build_hit_vfx.py</c> 生成,位于
 /// <c>flametail/scenes/vfx/hits/&lt;特效id&gt;.tscn</c>。
 /// </summary>
 public partial class FlipbookHitVfx : Node2D
@@ -54,6 +54,12 @@ public partial class FlipbookHitVfx : Node2D
         // 前 9 帧白光质心 (164~184,160~164) 吻合;图 463×423 中心 (231.5,211.5)
         // → offset = (67.5, 48.5)。
         ["ashlok_attack_01_hit_02"] = new Vector2(67.5f, 48.5f),
+        // gravel_attack_01_hit(砾普攻专用,不在随机池):HIT_POINT 锚 (152,147),
+        // 图 272×301 中心 (136,150.5) → offset = (-16, 3.5)。
+        ["gravel_attack_01_hit"] = new Vector2(-16f, 3.5f),
+        // mlynar_skill_03_hit_01(玛恩纳三技能专用,不在随机池):HIT_POINT 锚 (385,246),
+        // 图 705×599 中心 (352.5,299.5) → offset = (-32.5, 53.5)。
+        ["mlynar_skill_03_hit_01"] = new Vector2(-32.5f, 53.5f),
     };
 
     public static string RandomEffectId() => EffectIds[Rng.Next(EffectIds.Length)];

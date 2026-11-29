@@ -21,7 +21,8 @@ public partial class Entry
     public const string ModId = "flametail";
     public const string ResPath = $"res://{ModId}";
 
-    public static Logger Logger { get; } = new(ModId, LogType.Generic);
+    // 按 RitsuLib 指南使用框架工厂创建，得到与其它 Mod 一致的 [flametail] 日志通道。
+    public static Logger Logger { get; } = RitsuLibFramework.CreateLogger(ModId);
 
     public static void Initialize()
     {
@@ -48,9 +49,10 @@ public partial class Entry
         registry.RegisterCharacterStarterCard(typeof(flametailCharacter), typeof(flametailJab), 1, 2);
         registry.RegisterCharacterStarterCard(typeof(flametailCharacter), typeof(flametailSwift), 1, 3);
 
-        // [RegisterOwnedCardKeyword] 不会被 ModTypeDiscoveryHub 自动处理，
-        // 因此必须手动注册“反制”“疼痛”“支援”“即逝”“步法”词条，这样卡牌 CanonicalKeywords 里的 CardKeyword 值才能被识别。
-        // 注意：这里才是真正生效的注册（attribute 上的 CardDescriptionPlacement 不生效）。
+        // RitsuLib 0.6.x 的 ModTypeDiscoveryHub 已会自动处理 [RegisterOwnedCardKeyword]。
+        // 这里保留显式注册，让词条在内容注册前尽早建立；两处定义（attribute 与这里）必须完全一致，
+        // 相同数据的重复注册是幂等的，数据不一致会直接抛异常。
+        // 注意：卡牌 CanonicalKeywords 中的 CardKeyword 值即由这些注册产生。
         // “反制”/“步法”用 None：不向卡牌描述注入金句（描述里已由各卡以 [gold] 手动呈现“反制/反制时：”），
         // 仅保留 IncludeInCardHoverTip=true 的悬停说明。
         ModKeywordRegistry.For(ModId)

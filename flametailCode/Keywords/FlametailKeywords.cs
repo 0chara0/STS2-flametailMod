@@ -9,8 +9,9 @@ namespace flametail.Keywords;
 /// “反制”词条本身不注入描述文本（由各卡牌描述以 [gold] 手动呈现“反制/反制时：”），
 /// 仅提供卡牌悬停说明（IncludeInCardHoverTip）。
 ///
-/// 注意：[RegisterOwnedCardKeyword] 目前不会被 ModTypeDiscoveryHub 自动处理，
-/// 因此 Entry.Initialize 中还需要调用 ModKeywordRegistry.For(...).RegisterCardKeywordOwnedByLocNamespace(...)。
+/// 注意：RitsuLib 0.6.x 的 ModTypeDiscoveryHub 已会自动处理 [RegisterOwnedCardKeyword]；
+/// Entry.Initialize 中的显式注册用于让词条更早建立，其数据必须与本文件的 attribute 完全一致
+/// （相同数据的重复注册是幂等的，数据不一致会抛异常）。
 /// </summary>
 [RegisterOwnedCardKeyword(
     "Counter",

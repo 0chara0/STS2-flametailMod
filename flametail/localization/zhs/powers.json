@@ -82,5 +82,21 @@
   "FLAMETAIL_POWER_FLAMETAIL_INSIGHT_UPGRADED_POWER.title": "领悟",
   "FLAMETAIL_POWER_FLAMETAIL_INSIGHT_UPGRADED_POWER.description": "你每生成一张牌，随机将手牌中[blue]{Amount}[/blue]张有费用的牌的耗能变为0，持续到本场战斗结束。",
   "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.title": "长夜需尽",
-  "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.description": "在你的回合开始时，向手牌添加[blue]{Amount}[/blue]张[red]睡眠不佳[/red]，抽[blue]{Amount}[/blue]张牌，[gold]消耗[/gold][blue]{Amount}[/blue]张手牌，获得[blue]{Amount}[/blue]点能量。"
+  "FLAMETAIL_POWER_FLAMETAIL_NIGHT_MUST_END_POWER.description": "在你的回合开始时，向手牌添加[blue]{Amount}[/blue]张[red]睡眠不佳[/red]，抽[blue]{Amount}[/blue]张牌，[gold]消耗[/gold][blue]{Amount}[/blue]张手牌，获得[blue]{Amount}[/blue]点能量。",
+  "FLAMETAIL_POWER_FLAMETAIL_ON_FIELD_ALLY_POWER.title": "留场干员",
+  "FLAMETAIL_POWER_FLAMETAIL_ON_FIELD_ALLY_POWER.description": "代替你承受伤害，直到生命耗尽。",
+  "FLAMETAIL_POWER_FLAMETAIL_DRAIN_ECHO_POWER.title": "釜底抽薪·回响",
+  "FLAMETAIL_POWER_FLAMETAIL_DRAIN_ECHO_POWER.description": "下一张打出的牌额外结算{Amount}次。",
+  "FLAMETAIL_POWER_FLAMETAIL_ENERGY_NEXT_TURN_POWER.title": "下回合能量",
+  "FLAMETAIL_POWER_FLAMETAIL_ENERGY_NEXT_TURN_POWER.description": "下回合开始时获得{Amount}点能量。",
+  "FLAMETAIL_POWER_FLAMETAIL_FIRE_METEOR_EXTRA_TURN_POWER.title": "流火·额外回合",
+  "FLAMETAIL_POWER_FLAMETAIL_FIRE_METEOR_EXTRA_TURN_POWER.description": "下回合结束后额外行动一回合。",
+  "FLAMETAIL_POWER_FLAMETAIL_FLUID_MOTION_POWER.title": "流形",
+  "FLAMETAIL_POWER_FLAMETAIL_FLUID_MOTION_POWER.description": "获得[gold]步法[/gold]时，将「进退自如」返回手牌。",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_PENDING_POWER.title": "高速冲击·蓄势",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_PENDING_POWER.description": "下回合开始时获得[blue]{Amount}[/blue]点临时[gold]力量[/gold]。",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_TEMP_STRENGTH_POWER.title": "高速冲击·临时力量",
+  "FLAMETAIL_POWER_FLAMETAIL_HIGH_VELOCITY_IMPACT_TEMP_STRENGTH_POWER.description": "本回合获得[blue]{Amount}[/blue]点临时[gold]力量[/gold]，回合结束时移除。",
+  "FLAMETAIL_POWER_FLAMETAIL_RETAIN_ALL_COUNTERS_POWER.title": "全数保留",
+  "FLAMETAIL_POWER_FLAMETAIL_RETAIN_ALL_COUNTERS_POWER.description": "本回合跳过反制牌保留选择，直接保留手牌中所有[gold]反制[/gold]牌。"
 }

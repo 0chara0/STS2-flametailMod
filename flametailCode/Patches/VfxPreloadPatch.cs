@@ -42,6 +42,8 @@ internal static class VfxPreloadPatch
             // 两个命中特效材质(SummonedAllyVfx/FootFlashVfx/FlipbookHitVfx 共用)。
             $"{Entry.ResPath}/scenes/vfx/hits/hit_vfx_add.tres",
             $"{Entry.ResPath}/scenes/vfx/hits/hit_vfx_premul.tres",
+            // 玛恩纳脚底星光前层：普通透明 + RGB×3，压掉烘焙方块的硬边。
+            $"{Entry.ResPath}/scenes/vfx/hits/hit_vfx_mix_boost.tres",
         };
 
         // generated/<特效id>/<特效id>_frames.tres:逐目录自动发现,与 build_hit_vfx.py 输出对齐。
@@ -61,6 +63,12 @@ internal static class VfxPreloadPatch
         CollectScenes(paths, $"{Entry.ResPath}/scenes/vfx/hits");
         CollectScenes(paths, $"{Entry.ResPath}/scenes/vfx/summons");
 
+        // 留场干员的常驻立绘场景 + 它们的 spine 数据/图集。
+        // 这些不在上面两个目录里；首次召唤时才同步加载会卡一下，
+        // 尤其玛恩纳/临光/薇薇安娜的骨骼和 atlas。
+        CollectScenes(paths, $"{Entry.ResPath}/scenes/allies");
+        CollectResources(paths, $"{Entry.ResPath}/animations/vfx/summons", ".tres");
+
         // 后台会话由 NAssetLoader 逐帧泵(ResourceLoader 线程化加载,批 128),
         // 完成前特效仍走同步加载兜底,故 fire-and-forget 即可。
         AssetLoadingSession session = PreloadManager.Cache.CreateSession("flametail-vfx", paths);
@@ -76,6 +84,25 @@ internal static class VfxPreloadPatch
         foreach (string file in dir.GetFiles().Where(f => f.EndsWith(".tscn")))
         {
             paths.Add($"{dirPath}/{file}");
+        }
+    }
+
+    /// <summary>递归收集目录下的指定资源（例如干员的 *_skel_data.tres）。</summary>
+    private static void CollectResources(HashSet<string> paths, string dirPath, string suffix)
+    {
+        if (DirAccess.Open(dirPath) is not { } dir)
+        {
+            return;
+        }
+
+        foreach (string file in dir.GetFiles().Where(f => f.EndsWith(suffix)))
+        {
+            paths.Add($"{dirPath}/{file}");
+        }
+
+        foreach (string subDir in dir.GetDirectories())
+        {
+            CollectResources(paths, $"{dirPath}/{subDir}", suffix);
         }
     }
 }

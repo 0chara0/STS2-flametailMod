@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.Animation;
 using MegaCrit.Sts2.Core.Bindings.MegaSpine;
 using MegaCrit.Sts2.Core.Entities.Characters;
 using MegaCrit.Sts2.Core.Nodes.Combat;
+using MegaCrit.Sts2.Core.Saves.Runs;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Characters;
 using STS2RitsuLib.Scaffolding.Godot;
@@ -36,6 +37,19 @@ public sealed class flametailCharacter : ModCharacterTemplate<flametailCardPool,
 	// 初始血量和金币。
 	public override int StartingHp => 70;
 	public override int StartingGold => 99;
+
+	/// <summary>
+	/// 玛恩纳是否已被召唤过（左右逢源升级后的第 8 个选项，整局游戏限一次）。
+	///
+	/// 存在角色模型上，不存卡上：卡牌实例会被复制/序列化，读档与联机重放会让
+	/// 计数翻倍（见 flametailArmorUpgrade 的注释）。角色模型每局唯一，随存档序列化。
+	///
+	/// 战斗中不会立即置位：使用记录先放在 <see cref="flametail.Helpers.MlynarSummonTracker"/>
+	/// 的当前战斗上下文里，战斗正常结束才提交到这里。这样战斗中 SL 回到战斗开始、
+	/// 或退出重进这场战斗时，本次使用会一起重置。
+	/// </summary>
+	[SavedProperty]
+	public bool MlynarSummoned { get; set; }
 
 	// CharacterAssetProfile 按类别拆分。你只写需要替换的部分，其他字段会保留回退。
 	// AssetProfile 只指定模板自带的静态占位资源；没有复制的音频、拖尾、转场等资源继续从占位角色回退。

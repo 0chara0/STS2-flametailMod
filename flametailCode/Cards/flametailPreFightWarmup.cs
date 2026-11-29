@@ -17,7 +17,8 @@ namespace flametail.Cards;
 [RegisterCard(typeof(flametailCardPool))]
 public sealed class flametailPreFightWarmup : ModCardTemplate, IGainFootworkCard
 {
-    private const int BaseEnergyCost = 0;
+    // 修改文档：耗能 0→1，新增抽 1 张与 4(6) 点拉伸；升级为步法 +1、活力 +2、拉伸 +2。
+    private const int BaseEnergyCost = 1;
     private const CardType CardKind = CardType.Skill;
     private const CardRarity CardRarityValue = CardRarity.Uncommon;
     private const TargetType CardTarget = TargetType.Self;
@@ -33,11 +34,13 @@ public sealed class flametailPreFightWarmup : ModCardTemplate, IGainFootworkCard
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new IntVar("Footwork", 1),
-        new IntVar("Vigor", 4)
+        new IntVar("Vigor", 4),
+        new IntVar("Stretch", 4)
     ];
 
     protected override IEnumerable<IHoverTip> AdditionalHoverTips => new[] {
-        HoverTipFactory.FromPower<VigorPower>()
+        HoverTipFactory.FromPower<VigorPower>(),
+        HoverTipFactory.FromPower<StretchPower>()
     };
 
     public flametailPreFightWarmup() : base(BaseEnergyCost, CardKind, CardRarityValue, CardTarget, ShowInCardLibrary)
@@ -46,6 +49,8 @@ public sealed class flametailPreFightWarmup : ModCardTemplate, IGainFootworkCard
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        await CardPileCmd.Draw(choiceContext, 1, Owner);
+
         await PowerCmd.Apply<flametailFootworkPower>(
             choiceContext,
             Owner.Creature,
@@ -59,11 +64,19 @@ public sealed class flametailPreFightWarmup : ModCardTemplate, IGainFootworkCard
             DynamicVars["Vigor"].IntValue,
             Owner.Creature,
             this);
+
+        await PowerCmd.Apply<StretchPower>(
+            choiceContext,
+            Owner.Creature,
+            DynamicVars["Stretch"].IntValue,
+            Owner.Creature,
+            this);
     }
 
     protected override void OnUpgrade()
     {
         DynamicVars["Footwork"].UpgradeValueBy(1);
         DynamicVars["Vigor"].UpgradeValueBy(2);
+        DynamicVars["Stretch"].UpgradeValueBy(2);
     }
 }
