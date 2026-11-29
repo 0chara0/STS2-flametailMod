@@ -1,0 +1,109 @@
+[gd_resource type="SpriteFrames" load_steps=14 format=3]
+
+[ext_resource type="Texture2D" path="res://flametail/images/vfx/hits/generated/mlynar_skill_03_buff_01_back/atlas.png" id="1_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_1"]
+atlas = ExtResource("1_atlas")
+region = Rect2(237, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(474, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_3"]
+atlas = ExtResource("1_atlas")
+region = Rect2(711, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_4"]
+atlas = ExtResource("1_atlas")
+region = Rect2(948, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_5"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1185, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_6"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1422, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_7"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1659, 0, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_8"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 84, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_9"]
+atlas = ExtResource("1_atlas")
+region = Rect2(237, 84, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_10"]
+atlas = ExtResource("1_atlas")
+region = Rect2(474, 84, 237, 84)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_skill_03_buff_01_back_11"]
+atlas = ExtResource("1_atlas")
+region = Rect2(711, 84, 237, 84)
+filter_clip = true
+
+[resource]
+animations = [
+{
+"frames": [{
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_0")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_1")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_2")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_3")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_4")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_5")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_6")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_7")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_8")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_9")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_10")
+}, {
+"duration": 47.52,
+"texture": SubResource("AtlasTexture_mlynar_skill_03_buff_01_back_11")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}
+]

@@ -1,57 +1,70 @@
-[gd_resource type="SpriteFrames" load_steps=14 format=3 uid="uid://e0x8dyei4lpg"]
+[gd_resource type="SpriteFrames" load_steps=14 format=3]
 
-[ext_resource type="Texture2D" uid="uid://cu65k3nwviab0" path="res://flametail/images/vfx/hits/generated/vvana_skill_03_s_start_02/atlas.png" id="1_atlas"]
+[ext_resource type="Texture2D" path="res://flametail/images/vfx/hits/generated/vvana_skill_03_s_start_02/atlas.png" id="1_atlas"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_0"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_1"]
 atlas = ExtResource("1_atlas")
 region = Rect2(478, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_2"]
 atlas = ExtResource("1_atlas")
 region = Rect2(956, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_3"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1434, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_4"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1912, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_5"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2390, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_6"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2868, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_7"]
 atlas = ExtResource("1_atlas")
 region = Rect2(3346, 0, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_8"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 448, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_9"]
 atlas = ExtResource("1_atlas")
 region = Rect2(478, 448, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_10"]
 atlas = ExtResource("1_atlas")
 region = Rect2(956, 448, 478, 448)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vvana_skill_03_s_start_02_11"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1434, 448, 478, 448)
+filter_clip = true
 
 [resource]
-animations = [{
+animations = [
+{
 "frames": [{
 "duration": 12.87,
 "texture": SubResource("AtlasTexture_vvana_skill_03_s_start_02_0")
@@ -92,4 +105,5 @@ animations = [{
 "loop": false,
 "name": &"default",
 "speed": 30.0
-}]
+}
+]

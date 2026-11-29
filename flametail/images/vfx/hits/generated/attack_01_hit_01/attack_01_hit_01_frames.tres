@@ -5,122 +5,152 @@
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_0"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_1"]
 atlas = ExtResource("1_atlas")
 region = Rect2(461, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_2"]
 atlas = ExtResource("1_atlas")
 region = Rect2(922, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_3"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1383, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_4"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1844, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_5"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2305, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_6"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2766, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_7"]
 atlas = ExtResource("1_atlas")
 region = Rect2(3227, 0, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_8"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_9"]
 atlas = ExtResource("1_atlas")
 region = Rect2(461, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_10"]
 atlas = ExtResource("1_atlas")
 region = Rect2(922, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_11"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1383, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_12"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1844, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_13"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2305, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_14"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2766, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_15"]
 atlas = ExtResource("1_atlas")
 region = Rect2(3227, 502, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_16"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_17"]
 atlas = ExtResource("1_atlas")
 region = Rect2(461, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_18"]
 atlas = ExtResource("1_atlas")
 region = Rect2(922, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_19"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1383, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_20"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1844, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_21"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2305, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_22"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2766, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_23"]
 atlas = ExtResource("1_atlas")
 region = Rect2(3227, 1004, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_24"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 1506, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_25"]
 atlas = ExtResource("1_atlas")
 region = Rect2(461, 1506, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_26"]
 atlas = ExtResource("1_atlas")
 region = Rect2(922, 1506, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_27"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1383, 1506, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_28"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1844, 1506, 461, 502)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_attack_01_hit_01_29"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2305, 1506, 461, 502)
+filter_clip = true
 
 [resource]
 animations = [

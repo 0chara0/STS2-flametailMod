@@ -1,0 +1,149 @@
+[gd_resource type="SpriteFrames" load_steps=19 format=3]
+
+[ext_resource type="Texture2D" path="res://flametail/images/vfx/hits/generated/gravel_attack_01_hit/atlas.png" id="1_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_1"]
+atlas = ExtResource("1_atlas")
+region = Rect2(272, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(544, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_3"]
+atlas = ExtResource("1_atlas")
+region = Rect2(816, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_4"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1088, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_5"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1360, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_6"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1632, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_7"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1904, 0, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_8"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_9"]
+atlas = ExtResource("1_atlas")
+region = Rect2(272, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_10"]
+atlas = ExtResource("1_atlas")
+region = Rect2(544, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_11"]
+atlas = ExtResource("1_atlas")
+region = Rect2(816, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_12"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1088, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_13"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1360, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_14"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1632, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_15"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1904, 301, 272, 301)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gravel_attack_01_hit_16"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 602, 272, 301)
+filter_clip = true
+
+[resource]
+animations = [
+{
+"frames": [{
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_0")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_1")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_2")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_3")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_4")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_5")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_6")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_7")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_8")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_9")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_10")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_11")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_12")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_13")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_14")
+}, {
+"duration": 0.99,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_15")
+}, {
+"duration": 28.71,
+"texture": SubResource("AtlasTexture_gravel_attack_01_hit_16")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}
+]

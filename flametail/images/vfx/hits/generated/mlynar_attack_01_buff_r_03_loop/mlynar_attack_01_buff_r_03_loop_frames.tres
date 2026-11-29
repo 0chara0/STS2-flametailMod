@@ -1,0 +1,205 @@
+[gd_resource type="SpriteFrames" load_steps=26 format=3]
+
+[ext_resource type="Texture2D" path="res://flametail/images/vfx/hits/generated/mlynar_attack_01_buff_r_03_loop/atlas.png" id="1_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_0"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_1"]
+atlas = ExtResource("1_atlas")
+region = Rect2(273, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_2"]
+atlas = ExtResource("1_atlas")
+region = Rect2(546, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_3"]
+atlas = ExtResource("1_atlas")
+region = Rect2(819, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_4"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1092, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_5"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1365, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_6"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1638, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_7"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1911, 0, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_8"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_9"]
+atlas = ExtResource("1_atlas")
+region = Rect2(273, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_10"]
+atlas = ExtResource("1_atlas")
+region = Rect2(546, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_11"]
+atlas = ExtResource("1_atlas")
+region = Rect2(819, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_12"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1092, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_13"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1365, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_14"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1638, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_15"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1911, 125, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_16"]
+atlas = ExtResource("1_atlas")
+region = Rect2(0, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_17"]
+atlas = ExtResource("1_atlas")
+region = Rect2(273, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_18"]
+atlas = ExtResource("1_atlas")
+region = Rect2(546, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_19"]
+atlas = ExtResource("1_atlas")
+region = Rect2(819, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_20"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1092, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_21"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1365, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_22"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1638, 250, 273, 125)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlynar_attack_01_buff_r_03_loop_23"]
+atlas = ExtResource("1_atlas")
+region = Rect2(1911, 250, 273, 125)
+filter_clip = true
+
+[resource]
+animations = [
+{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_10")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_11")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_13")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_15")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_16")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_18")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_19")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_21")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlynar_attack_01_buff_r_03_loop_23")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}
+]

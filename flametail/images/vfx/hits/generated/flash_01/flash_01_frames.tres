@@ -5,26 +5,32 @@
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_0"]
 atlas = ExtResource("1_atlas")
 region = Rect2(0, 0, 428, 340)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_1"]
 atlas = ExtResource("1_atlas")
 region = Rect2(428, 0, 428, 340)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_2"]
 atlas = ExtResource("1_atlas")
 region = Rect2(856, 0, 428, 340)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_3"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1284, 0, 428, 340)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_4"]
 atlas = ExtResource("1_atlas")
 region = Rect2(1712, 0, 428, 340)
+filter_clip = true
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flash_01_5"]
 atlas = ExtResource("1_atlas")
 region = Rect2(2140, 0, 428, 340)
+filter_clip = true
 
 [resource]
 animations = [
