@@ -30,19 +30,19 @@ public sealed class CounterContext
     public Creature? CurrentAttacker { get; set; }
 
     /// <summary>
-    /// 当前正在处理的那次攻击是否被完全抵消（闪避或完全格挡）。
+    /// 当前正在处理的那次攻击是否被完全抵消（闪避、完全格挡，或被留场干员/瓦皮接走）。
     /// </summary>
     public bool LastAttackMitigated { get; set; }
 
     /// <summary>
     /// 当前正在处理的那次攻击是否让你实际受到了伤害（伤害 &gt; 0）。
-    /// 闪避、完全格挡、或攻击伤害本身为 0 时都为 false。
+    /// 闪避、完全格挡、重定向承伤、或攻击伤害本身为 0 时都为 false。
     /// </summary>
     public bool TookDamage { get; set; }
 
     /// <summary>
-    /// 当前正在处理的那次攻击是否被【闪避】抵消（不含"完全格挡"）。
-    /// 与 <see cref="LastAttackMitigated"/>（闪避或完全格挡）区分：借势只认闪避（修改文档 [2]）。
+    /// 当前正在处理的那次攻击是否被【闪避】抵消（不含"完全格挡"、也不含干员承伤）。
+    /// 与 <see cref="LastAttackMitigated"/> 区分：借势只认闪避（修改文档 [2]）。
     /// </summary>
     public bool WasDodged { get; set; }
 

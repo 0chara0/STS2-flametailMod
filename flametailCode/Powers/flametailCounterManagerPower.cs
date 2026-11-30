@@ -152,7 +152,8 @@ public sealed class flametailCounterManagerPower : ModPowerTemplate
     }
 
     /// <summary>
-    /// 在受到伤害后触发反制。此时闪避已经被消耗，可以正确读取 DodgeBlockPatch.WasAttackDodged。
+    /// 在受到伤害后触发反制。此时闪避已经被消耗，可以正确读取 DodgeBlockPatch.WasAttackDodged；
+    /// 伤害被留场干员/瓦皮接走时读取 WasPreBlockAbsorbed，同样记为「攻击已被抵消」。
     /// </summary>
     public override async Task AfterDamageReceived(
         PlayerChoiceContext choiceContext,
@@ -189,9 +190,14 @@ public sealed class flametailCounterManagerPower : ModPowerTemplate
         bool oldDodged = context.WasDodged;
         bool dodged = DodgeBlockPatch.WasAttackDodged(target);
         bool fullyBlocked = result.WasFullyBlocked;
-        context.LastAttackMitigated = dodged || fullyBlocked;
-        // 只有实际受到伤害（伤害 > 0）才为 true；闪避、完全格挡、或攻击伤害为 0 都视为未受伤。
-        context.TookDamage = !dodged && !fullyBlocked && result.TotalDamage > 0;
+        // 伤害被留场干员/瓦皮整段接走时，玩家本体的格挡/闪避都不参与，
+        // 但这次攻击对玩家而言同样算“已被抵消”（破隙等反制牌据此正常打出）。
+        // 干员被打死、溢出伤害真的落到玩家身上时不算抵消。
+        bool absorbedByRedirect = DodgeBlockPatch.WasPreBlockAbsorbed(target)
+            && result.UnblockedDamage <= 0;
+        context.LastAttackMitigated = dodged || fullyBlocked || absorbedByRedirect;
+        // 只有实际受到伤害（伤害 > 0）才为 true；闪避、完全格挡、重定向承伤、或攻击伤害为 0 都视为未受伤。
+        context.TookDamage = !dodged && !fullyBlocked && !absorbedByRedirect && result.TotalDamage > 0;
         context.WasDodged = dodged;
         context.CurrentAttacker = dealer;
 

@@ -21,8 +21,11 @@ namespace flametail.Powers;
 /// <summary>
 /// 闪避：优先于格挡抵消 1 次攻击伤害；在玩家回合开始时清除。
 ///
-/// 实现上通过 Harmony 补丁拦截 Creature.DamageBlockInternal，使闪避在真实格挡
-/// 被扣除之前就把伤害吸收掉，同时不影响敌方意图预览的攻击数字。
+/// 实现上由 <see cref="DodgeBlockPatch"/> 在伤害入口登记、在格挡预演/真实结算两处
+/// 拦截 Creature.DamageBlockInternal，使闪避在真实格挡被扣除之前就把伤害吸收掉，
+/// 同时不影响敌方意图预览的攻击数字。
+/// 本 power 只在 <see cref="BeforeDamageReceived"/> 里扣层——登记已由补丁完成，
+/// 没有登记（例如伤害被留场干员接走）就不扣层。
 /// </summary>
 [RegisterPower]
 public sealed class flametailDodgePower : ModPowerTemplate
@@ -97,6 +100,13 @@ public sealed class flametailDodgePower : ModPowerTemplate
             return Task.CompletedTask;
         }
 
+        // 登记在伤害入口完成；没有标记说明这次伤害不该由闪避承担
+        // （例如已被留场干员接走），此时不扣层。
+        if (!DodgeBlockPatch.HasPending(Owner))
+        {
+            return Task.CompletedTask;
+        }
+
         if (!props.IsPoweredAttack())
         {
             return Task.CompletedTask;
@@ -107,7 +117,15 @@ public sealed class flametailDodgePower : ModPowerTemplate
             return Task.CompletedTask;
         }
 
-        if (Amount <= 0 || (int)amount <= 0)
+        if ((int)amount <= 0)
+        {
+            // 伤害已被其他效果削到 0：既不扣层，也别让这次攻击被记成“已闪避”
+            // （借势等反制牌会读这个标记）。
+            DodgeBlockPatch.ClearDodge(Owner);
+            return Task.CompletedTask;
+        }
+
+        if (Amount <= 0)
         {
             return Task.CompletedTask;
         }
@@ -117,12 +135,8 @@ public sealed class flametailDodgePower : ModPowerTemplate
 
     private async Task ConsumeDodgeAsync(PlayerChoiceContext choiceContext)
     {
-        // 消耗 1 层闪避，并通知补丁跳过本次格挡消耗。
+        // 消耗 1 层闪避；本次伤害的格挡跳过由 DodgeBlockPatch 里已登记的标记负责。
         await PowerCmd.ModifyAmount(choiceContext, this, -1, Owner, null);
-        if (Owner != null)
-        {
-            DodgeBlockPatch.RegisterDodge(Owner);
-        }
     }
 
     public override async Task AfterPlayerTurnStartEarly(PlayerChoiceContext choiceContext, Player player)

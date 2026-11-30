@@ -85,12 +85,15 @@ public sealed class flametailOnFieldAllyPower : ModPowerTemplate
         }
 
         Creature? owner = Owner;
-        if (owner == null || owner.IsDead)
+        if (owner == null || owner.IsDead || !IsActiveGuard(owner))
         {
             return target;
         }
 
-        return IsActiveGuard(owner) ? owner : target;
+        // 注意：这里刻意不看上一个监听器给出的 target。瓦皮（Wuppy）也用这个钩子，
+        // 干员按设计是「顶在前面」的那只，所以在场期间由它承伤；干员倒下/退场后
+        // IsActiveGuard 变为 false，瓦皮会自然接回。
+        return owner;
     }
 
     /// <summary>兜底：干员不被敌方选中。敌人意图本身只指向玩家。</summary>
